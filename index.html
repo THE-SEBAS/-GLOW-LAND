@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GLOW LAND - Joyería Universal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&family=Rubik+Beastly&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="progress-bar" id="progress-bar"></div>
+
+<header>
+  <nav id="nav">
+    <a href="#home" class="logo"><img src="images/logo.png" alt="Logo GLOW LAND"> GLOW LAND</a>
+    <ul class="nav-links" id="links">
+      <li><a href="#home">HOME</a></li>
+      <li><a href="#about">NOSOTROS</a></li>
+      <li><a href="#gallery">GALERÍA</a></li>
+      <li><a href="#shop">TIENDA</a></li>
+      <li><a href="#contact">CONTACTO</a></li>
+    </ul>
+    <div class="nav-actions"><div class="nav-icon">💍</div><div class="nav-icon">💎</div></div>
+    <button class="burger" id="burger" aria-label="Menú">☰</button>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <p class="hero-bg-text">GLOW LAND</p>
+  <div class="hero-left">
+    <p class="hero-tag">Estilo y Elegancia 📿</p>
+    <h1 class="hero-title">GLOW LAND<span>Luce tus outfits con lo que te hace sentir especial</span></h1>
+    <p class="hero-sub">Conoce nuestra colección exclusiva de joyas con <strong>GLOW LAND</strong>, que combina lo elegante de las joyas con tu estilo único y llamativo.</p>
+    <div class="btn-group">
+      <a href="#shop" class="btn btn-primary">Comprar Ahora</a>
+      <a href="#gallery" class="btn btn-secondary">Ver Galería</a>
+    </div>
+    <div class="hero-stats">
+      <div><p class="stat-num" data-to="17">0</p><p class="stat-label">Joyas en<br>galería</p></div>
+      <div><p class="stat-num" data-to="5">0</p><p class="stat-label">Miembros<br>del equipo</p></div>
+      <div><p class="stat-num" data-to="5">0</p><p class="stat-label">Categorías<br>de joyas</p></div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-img-container">
+      <div class="hero-img-bg" id="slider"></div>
+      <p class="hero-caption" id="caption">✨ Joya destacada</p>
+      <div class="scroll-badge">
+        <svg viewBox="0 0 80 80"><defs><path id="circle" d="M 40,40 m -27,0 a 27,27 0 1,1 54,0 a 27,27 0 1,1 -54,0"/></defs>
+          <text><textPath href="#circle">DESLIZA HACIA ABAJO • </textPath></text></svg>
+        <span class="scroll-arrow">⬇</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div id="marquee"></div></div>
+
+<section id="about">
+  <p class="section-label reveal">Conoce a nuestro personal</p>
+  <h2 class="section-title reveal">Gran personal amable y de confianza</h2>
+  <div class="team-grid" id="team"></div>
+
+  <div class="why reveal">
+    <div class="why-card"><span>💎</span><h3>Calidad</h3><p>Cada pieza pasa por revisión antes de llegar a ti.</p></div>
+    <div class="why-card"><span>✨</span><h3>Variedad</h3><p>Aretes, collares, pulseras, anillos y accesorios para el cabello.</p></div>
+    <div class="why-card"><span>🤝</span><h3>Confianza</h3><p>Un equipo amable que te atiende directo por WhatsApp.</p></div>
+  </div>
+
+  <div class="faq">
+    <h3 class="faq-title reveal">Preguntas frecuentes</h3>
+    <details class="reveal" open><summary>¿Por qué comprar en GLOW LAND?</summary>
+      <p>Porque en GLOW LAND no vendemos solo joyas, te ayudamos a resaltar tu estilo. Cada temporada renovamos nuestro catálogo con diseños elegantes, llamativos y fáciles de combinar con tus outfits, y siempre encontrarás atención cercana y honesta de un equipo que quiere que quedes feliz con tu compra.</p></details>
+    <details class="reveal"><summary>¿Qué calidad tienen nuestros productos?</summary>
+      <p>Cuidamos cada detalle: los acabados, el brillo de los cristales, los cierres y la resistencia de cada pieza. Contamos con una persona encargada del control de calidad que revisa los productos antes de ofrecerlos, para que recibas joyas bien presentadas y duraderas.</p></details>
+    <details class="reveal"><summary>¿Qué tipos de joyas puedo encontrar?</summary>
+      <p>Tenemos una colección variada: aretes para toda ocasión, collares delicados, pulseras con charms, anillos con piedras llamativas y pasadores para el cabello. Hay opciones en dorado, plateado y de colores, ya sea para el día a día o para una ocasión especial.</p></details>
+    <details class="reveal"><summary>¿Cómo puedo hacer mi pedido?</summary>
+      <p>Es muy sencillo: elige tu joya en la tienda o la galería, presiona el botón "Pedir por WhatsApp" y nuestro equipo te responderá para confirmar disponibilidad, precio y la forma de entrega.</p></details>
+    <details class="reveal"><summary>¿Cómo cuido mis joyas para que duren más?</summary>
+      <p>Guárdalas en un lugar seco y por separado, evita el contacto con perfumes, cremas y agua, y límpialas suavemente con un paño seco y suave. Así conservarán su brillo por mucho más tiempo.</p></details>
+    <details class="reveal"><summary>¿Quiénes somos?</summary>
+      <p>Somos un equipo de cinco personas apasionadas por la joyería: gerencia, ventas, compras, atención al cliente y control de calidad, trabajando juntos para que cada cliente brille con lo que lo hace sentir especial.</p></details>
+  </div>
+</section>
+
+<section id="gallery">
+  <p class="section-label reveal">Nuestra colección</p>
+  <h2 class="section-title reveal">Galería</h2>
+  <div class="filters reveal" id="filters"></div>
+  <div class="gallery" id="gal"></div>
+</section>
+
+<section id="shop">
+  <p class="section-label reveal">Lo último en moda</p>
+  <h2 class="section-title reveal">Catálogo de la temporada</h2>
+  <div class="shop-grid" id="shopgrid"></div>
+</section>
+
+<section id="contact">
+  <p class="section-label reveal">Contacta a nuestro personal para más información</p>
+  <h2 class="section-title reveal">Contactos</h2>
+  <div class="team-grid" id="contacts"></div>
+</section>
+</main>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="#home" class="logo" style="font-size:1.3rem"><img src="images/logo.png" alt="Logo GLOW LAND"> GLOW LAND</a>
+      <p>Con GLOW LAND tus outfits resaltarán mucho más gracias a los catálogos que sacamos cada temporada. ¡No esperes más y compra ahora!</p>
+    </div>
+    <div class="footer-col"><h3>Acceso rápido</h3>
+      <ul class="footer-link">
+        <li><a href="#home">Inicio</a></li><li><a href="#about">Nosotros</a></li><li><a href="#gallery">Galería</a></li>
+        <li><a href="#shop">Tienda</a></li><li><a href="#contact">Contacto</a></li>
+      </ul></div>
+    <div class="footer-col"><h3>Servicios</h3>
+      <ul class="footer-link"><li><a href="#contact">Centro de ayuda</a></li><li><a href="#contact">Opinión personal</a></li><li><a href="#shop">Opinión de catálogos</a></li></ul></div>
+    <div class="footer-col"><h3>Síguenos</h3>
+      <ul class="footer-link"><li><a href="#">Instagram</a></li><li><a href="#">Facebook</a></li><li><a href="#">TikTok</a></li></ul></div>
+  </div>
+  <div class="footer-bottom">
+    <p>Copyright © 2026 GLOW LAND</p>
+    <div class="footer-bottom-links"><a href="#">Términos y Condiciones</a><a href="#">Política de Privacidad</a></div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lb">
+  <button class="lb-btn lb-close" id="lbc" aria-label="Cerrar">✕</button>
+  <button class="lb-btn lb-prev" id="lbp" aria-label="Anterior">❮</button>
+  <button class="lb-btn lb-next" id="lbn" aria-label="Siguiente">❯</button>
+  <div class="lb-box"><img id="lbi" alt=""><p id="lbt"></p></div>
+</div>
+
+<script>
+/* ====== DATOS: edita nombres, precios y categorías aquí ====== */
+const WHATSAPP = "593999999999"; // 593 + número sin el 0 inicial
+const joyas = [
+  {f:"joya-01", n:"Aretes Cascada Noir",       c:"Aretes",   p:"18,99"},
+  {f:"joya-02", n:"Aretes Cruz de Acero",      c:"Aretes",   p:"9,99"},
+  {f:"joya-03", n:"Collar Corazones Dorado",   c:"Collares", p:"15,99", shop:1},
+  {f:"joya-04", n:"Pulsera Charms Náutica",    c:"Pulseras", p:"14,50", shop:1},
+  {f:"joya-05", n:"Aretes Osito Negro",        c:"Aretes",   p:"12,99", shop:1},
+  {f:"joya-06", n:"Pasador Luna Carmesí",      c:"Cabello",  p:"8,50",  shop:1},
+  {f:"joya-07", n:"Collar Gemas Esmeralda",    c:"Collares", p:"13,99"},
+  {f:"joya-08", n:"Pasador Flor de Perla",     c:"Cabello",  p:"9,50"},
+  {f:"joya-09", n:"Anillo Zafiro Noche",       c:"Anillos",  p:"11,99", shop:1},
+  {f:"joya-10", n:"Pasador Campanillas",       c:"Cabello",  p:"9,50"},
+  {f:"joya-11", n:"Pulsera Cristal Turquesa",  c:"Pulseras", p:"12,50"},
+  {f:"joya-12", n:"Aretes Llave Arcoíris",     c:"Aretes",   p:"10,99"},
+  {f:"joya-13", n:"Collar Hoja Dorada",        c:"Collares", p:"16,99"},
+  {f:"joya-14", n:"Aretes Argolla Gruesa",     c:"Aretes",   p:"11,50"},
+  {f:"joya-15", n:"Aretes Hoja con Brillos",   c:"Aretes",   p:"15,50"},
+  {f:"joya-16", n:"Aretes Flor Fucsia",        c:"Aretes",   p:"10,50"},
+  {f:"joya-17", n:"Aretes Mariposa Azul",      c:"Aretes",   p:"13,50", shop:1}
+];
+const equipo = [
+  {n:"Juan Santana", f:"juan",  r:"Gerente general",     t:"0962737844"},
+  {n:"Alex Tomala", f:"alex",   r:"Coord. de ventas",    t:"0995164989"},
+  {n:"Daniela Tigua", f:"daniela", r:"Sup. de compras",     t:"0968800148"},
+  {n:"Kiara Marin", f:"kiara",   r:"Atención al cliente", t:"0962018210"},
+  {n:"Genesis Vera", f:"genesis",  r:"Control de calidad",  t:"0967007364"}
+];
+/* ============================================================ */
+const $ = s => document.querySelector(s);
+const img = j => `images/${j.f}.jpg`;
+const ini = n => n.split(" ").map(w=>w[0]).join("");
+const wa = (t,msg) => `https://wa.me/593${t.replace(/^0/,"")}?text=${encodeURIComponent(msg)}`;
+
+// Hero slider
+const feat = joyas.filter(j=>j.shop);
+$("#slider").innerHTML = feat.map((j,i)=>`<img src="${img(j)}" alt="${j.n}" class="${i?'':'on'}">`).join("");
+let si=0; const sl=[...document.querySelectorAll("#slider img")];
+setInterval(()=>{sl[si].classList.remove("on"); si=(si+1)%sl.length; sl[si].classList.add("on"); $("#caption").textContent="✨ "+feat[si].n;},3500);
+$("#caption").textContent="✨ "+feat[0].n;
+
+// Marquee
+const words = ["💎 ARETES","💍 ANILLOS","📿 COLLARES","✨ PULSERAS","🎀 PASADORES"];
+$("#marquee").innerHTML = [...words,...words,...words,...words].map(w=>`<span>${w}</span>`).join("");
+
+// Equipo y contactos
+$("#team").innerHTML = equipo.map(p=>`<div class="person reveal"><div class="avatar"><img src="images/${p.f}.jpg" alt="${p.n}"></div>
+  <p class="person-role">${p.r}</p><p class="person-name">${p.n}</p></div>`).join("");
+$("#contacts").innerHTML = equipo.map(p=>`<div class="person reveal"><div class="avatar"><img src="images/${p.f}.jpg" alt="${p.n}"></div>
+  <p class="person-name">${p.n}</p><p class="person-num">📞 ${p.t}</p>
+  <a class="wa" href="${wa(p.t,'Hola, quiero información sobre GLOW LAND 💎')}" target="_blank" rel="noopener">WhatsApp</a></div>`).join("");
+
+// Galería + filtros
+const cats = ["Todas",...new Set(joyas.map(j=>j.c))];
+$("#filters").innerHTML = cats.map((c,i)=>`<button class="filter ${i?'':'on'}" data-c="${c}">${c}</button>`).join("");
+$("#gal").innerHTML = joyas.map((j,i)=>`<figure class="g-item reveal" data-c="${j.c}" data-i="${i}">
+  <img src="${img(j)}" alt="${j.n}" loading="lazy"><span>${j.n}</span></figure>`).join("");
+$("#filters").addEventListener("click",e=>{
+  const b=e.target.closest(".filter"); if(!b) return;
+  document.querySelectorAll(".filter").forEach(x=>x.classList.toggle("on",x===b));
+  document.querySelectorAll(".g-item").forEach(g=>g.classList.toggle("hide",b.dataset.c!=="Todas"&&g.dataset.c!==b.dataset.c));
+});
+
+// Lightbox
+let cur=0;
+const show = i => { const vis=[...document.querySelectorAll(".g-item:not(.hide)")].map(g=>+g.dataset.i);
+  const k=vis.indexOf(i); cur=vis[(k+vis.length)%vis.length]; const j=joyas[cur];
+  $("#lbi").src=img(j); $("#lbi").alt=j.n; $("#lbt").textContent=`${j.n} · $${j.p}`; };
+const step = d => { const vis=[...document.querySelectorAll(".g-item:not(.hide)")].map(g=>+g.dataset.i); show(vis[(vis.indexOf(cur)+d+vis.length)%vis.length]); };
+$("#gal").addEventListener("click",e=>{const g=e.target.closest(".g-item"); if(!g) return; show(+g.dataset.i); $("#lb").classList.add("open");});
+$("#lbc").onclick=()=>$("#lb").classList.remove("open");
+$("#lbp").onclick=()=>step(-1); $("#lbn").onclick=()=>step(1);
+$("#lb").addEventListener("click",e=>{if(e.target.id==="lb") $("#lb").classList.remove("open");});
+document.addEventListener("keydown",e=>{ if(!$("#lb").classList.contains("open")) return;
+  if(e.key==="Escape") $("#lb").classList.remove("open"); if(e.key==="ArrowLeft") step(-1); if(e.key==="ArrowRight") step(1); });
+
+// Tienda
+$("#shopgrid").innerHTML = feat.map(j=>`<div class="shop-card reveal"><div class="shop-img"><img src="${img(j)}" alt="${j.n}" loading="lazy"></div>
+  <div class="shop-info"><p class="shop-name">${j.n}</p><p class="shop-num">$${j.p}</p>
+  <a class="btn" target="_blank" rel="noopener" href="https://wa.me/${WHATSAPP}?text=${encodeURIComponent('Hola, quiero comprar: '+j.n+' ($'+j.p+')')}">Pedir por WhatsApp</a></div></div>`).join("");
+
+// Scroll: barra, nav, enlace activo
+const nav=$("#nav");
+addEventListener("scroll",()=>{
+  const h=document.documentElement; $("#progress-bar").style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%";
+  nav.classList.toggle("small",scrollY>60);
+},{passive:true});
+const secs=[...document.querySelectorAll("main section")];
+secs.forEach(sec=>new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting) document.querySelectorAll(".nav-links a").forEach(a=>a.classList.toggle("active",a.getAttribute("href")==="#"+sec.id)); }),{rootMargin:"-45% 0px -50% 0px"}).observe(sec));
+$("#burger").onclick=()=>$("#links").classList.toggle("open");
+$("#links").onclick=()=>$("#links").classList.remove("open");
+
+// Reveal + contadores
+const io=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){e.target.classList.add("in"); io.unobserve(e.target);} }),{threshold:.12});
+document.querySelectorAll(".reveal").forEach((el,i)=>{el.style.transitionDelay=(i%5)*80+"ms"; io.observe(el);});
+document.querySelectorAll(".stat-num").forEach(el=>{const to=+el.dataset.to; let n=0; const t=setInterval(()=>{el.textContent=++n; if(n>=to) clearInterval(t);},70);});
+
+// Destellos del hero
+const hero=$("#home");
+for(let i=0;i<14;i++){const s=document.createElement("span"); s.className="sparkle"; s.textContent=["✦","✧","💎"][i%3];
+  s.style.cssText=`left:${Math.random()*100}%;top:${Math.random()*100}%;font-size:${10+Math.random()*16}px;animation-delay:${Math.random()*4}s`; hero.appendChild(s);}
+</script>
+</body>
+</html>
